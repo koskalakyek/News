@@ -1132,5 +1132,131 @@
     "source": "Stratechery (Ben Thompson)",
     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
     "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+    "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+    "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+    "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "US Supreme Court allows firing squad execution of former soldier",
+    "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+    "link": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+    "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "India overhauls tax relief system for offshore transactions",
+    "link": "https://www.ft.com/content/9de2648c-9542-4a88-b5ac-3554f0cac087?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+    "link": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Finance",
+    "source": "Federal Reserve - Press Releases",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+    "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "The European Space Agency is seeking its own human spaceflight program",
+    "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+  },
+  {
+    "date": "2026-12-04T23:41:39.269745+00:00",
+    "topic": "Edge of Science",
+    "source": "Stratechery (Ben Thompson)",
+    "title": "2026.49: Agent Questions",
+    "link": "https://stratechery.com/2026/agent-questions/"
   }
 ]
