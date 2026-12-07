@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "2026-12-07T03:09:03.770406+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Israel’s Eisenkot says he can form government",
+    "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
+  },
+  {
+    "date": "2026-12-07T03:09:03.770406+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+    "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-07T03:09:03.770406+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
+    "link": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1"
+  }
+]
