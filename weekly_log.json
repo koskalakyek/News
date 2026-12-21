@@ -1,1 +1,317 @@
-[]
+[
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "FirstFT: Abramovich helped Kremlin build A7 network, say insiders",
+    "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Will the New South continue to surge?",
+    "link": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Act now to avoid an AI sudden stop to the economy",
+    "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "EU to review free trade agreements to root out hidden barriers",
+    "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Being good at being prime minister is not enough",
+    "link": "https://www.ft.com/content/ea62d074-a81f-4818-9b81-02062a988a57"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "What’s going on at Number 10 North?",
+    "link": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "One-share-one-vote is a luxury EU airlines can’t easily afford",
+    "link": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+    "link": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+    "link": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+    "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "The new age of every nation for itself",
+    "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Obsessed with . . . chips: where to find London’s finest",
+    "link": "https://www.ft.com/content/62a43ab3-b16c-4129-8f17-be3b5dc11a2f?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Influencers under pressure to attract older fans ahead of UK social media ban",
+    "link": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Cristina Kirchner’s living ‘ghost’ haunts Argentina’s left",
+    "link": "https://www.ft.com/content/eae8a882-13b4-4cac-b6c2-022131b9f544?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Christmas style under the sun",
+    "link": "https://www.ft.com/content/7ceb57e0-041a-4e8f-88df-3a20eda22eec"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "link": "https://arxiv.org/abs/2612.29581"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "link": "https://arxiv.org/abs/2612.29645"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+    "link": "https://arxiv.org/abs/2612.29654"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "link": "https://arxiv.org/abs/2612.29685"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "link": "https://arxiv.org/abs/2612.29693"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "link": "https://arxiv.org/abs/2612.29697"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Encoding Move Recommendations using Hanabi Hints",
+    "link": "https://arxiv.org/abs/2612.29698"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "link": "https://arxiv.org/abs/2612.29743"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "link": "https://arxiv.org/abs/2612.29747"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "link": "https://arxiv.org/abs/2612.29759"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+    "link": "https://arxiv.org/abs/2612.29776"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+    "link": "https://arxiv.org/abs/2612.29781"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Cut Generation with Large Language Models and Formal Verification",
+    "link": "https://arxiv.org/abs/2612.29783"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+    "link": "https://arxiv.org/abs/2612.29805"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - cs.AI (هوش مصنوعی)",
+    "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+    "link": "https://arxiv.org/abs/2612.29806"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+    "link": "https://arxiv.org/abs/2612.29498"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Mixed-state quantum topological order without topological entanglement",
+    "link": "https://arxiv.org/abs/2612.29500"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
+    "link": "https://arxiv.org/abs/2612.29507"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "A comprehensive quantum information module for Qibo",
+    "link": "https://arxiv.org/abs/2612.29517"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
+    "link": "https://arxiv.org/abs/2612.29525"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
+    "link": "https://arxiv.org/abs/2612.29527"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
+    "link": "https://arxiv.org/abs/2612.29531"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
+    "link": "https://arxiv.org/abs/2612.29543"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Non-ideal quantum reference frames can provide more information than ideal ones",
+    "link": "https://arxiv.org/abs/2612.29554"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
+    "link": "https://arxiv.org/abs/2612.29586"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
+    "link": "https://arxiv.org/abs/2612.29639"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+    "link": "https://arxiv.org/abs/2612.29668"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias",
+    "link": "https://arxiv.org/abs/2612.29702"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Generalized analysis of Trotter extrapolation",
+    "link": "https://arxiv.org/abs/2612.29705"
+  },
+  {
+    "date": "2026-12-21T07:07:51.524542+00:00",
+    "topic": "Edge of Science",
+    "source": "arXiv - quant-ph (فیزیک کوانتوم)",
+    "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
+    "link": "https://arxiv.org/abs/2612.29725"
+  }
+]
