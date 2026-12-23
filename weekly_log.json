@@ -677,5 +677,54 @@
     "source": "Stratechery (Ben Thompson)",
     "title": "Winter Break: December 22nd to January 4th",
     "link": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Japan is exposed by its cyber-risk vulnerability",
+    "link": "https://www.ft.com/content/4f4224d9-14bb-47fb-9ea6-54d90b4f921f?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds",
+    "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Finance",
+    "source": "Financial Times",
+    "title": "Hong Kong’s Jimmy Lai hospitalised",
+    "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+    "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/"
+  },
+  {
+    "date": "2026-12-23T02:00:36.249908+00:00",
+    "topic": "Edge of Science",
+    "source": "Ars Technica",
+    "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+    "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
   }
 ]
